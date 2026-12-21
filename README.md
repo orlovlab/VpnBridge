@@ -6,7 +6,6 @@
 
 [![Release](https://img.shields.io/github/v/release/orlovlab/VpnBridge?style=for-the-badge&color=FF6A2B&label=Релиз)](https://github.com/orlovlab/VpnBridge/releases/latest)
 [![Платформа](https://img.shields.io/badge/Android-12%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/orlovlab/VpnBridge/releases/latest)
-[![Тема](https://img.shields.io/badge/тема-оранжевая%20%2F%20Material%20You-FF4F8B?style=for-the-badge)](https://github.com/orlovlab/VpnBridge/releases/latest)
 
 <a href="https://github.com/orlovlab/VpnBridge/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20Скачать%20APK-FF6A2B?style=for-the-badge&logoColor=white" alt="Скачать APK" height="52"></a>
 
